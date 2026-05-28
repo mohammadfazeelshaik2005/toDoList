@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  height: 100vh;
+  background-color: rgb(254, 242, 242);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  border: 2px solid black;
+  border-radius: 2px;
+  width: 70vh;
+  text-align: center;
+  padding: 30px;
+  border-radius: 5px;
+  background-color: aliceblue;
+  box-shadow: 2px 2px 5px 5px gainsboro;
+  animation: animate;
+  animation-duration: 1.5s;
+}
+.container h1 {
+  margin: 10px;
+}
+.container input {
+  margin: 5px;
+  transform: scale(1.3);
+}
+.container input::placeholder {
+  font-size: xx-small;
+  padding: 2px;
+}
+.container button {
+  /* transform: scale(1.3); */
+  margin-left: 20px;
+  padding: 4px;
+}
+ul {
+  list-style: none;
+  padding: 5px;
+  width: 25vw;
+  margin: auto;
+}
+ul li {
+  padding: 2px;
+  padding-left: 10px;
+  border: 1px solid black;
+  margin: 2px;
+  border-radius: 3px;
+  text-align: left;
+  font-size: large;
+}
+ul li:hover {
+  transform: scale(1.05);
+  transition-duration: 0.4s;
+}
+.red {
+  color: red;
+  text-decoration: line-through;
+}
+@keyframes animate {
+  0% {
+    transform: scale(0);
+  }
+  60% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
